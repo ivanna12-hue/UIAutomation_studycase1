@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="tests.ProductCategoryNAddMultipleFiltersTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-11-24T15:23:22.287Z" hostname="IVANNA" time="11.063">
+  <properties/>
+  <testcase name="verifyUserCanApplyMultipleFilters" classname="tests.ProductCategoryNAddMultipleFiltersTest" time="11.063"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[Nov 24, 2025 10:23:20 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 142, returning the closest version; found: 139; Please update to a Selenium version that supports CDP version 142
+]]></system-err>
+</testsuite>
